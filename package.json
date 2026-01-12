@@ -1,0 +1,13 @@
+{
+  "name": "one-percent-guardian",
+  "version": "1.0.0",
+  "description": "Safety logic for sales prospecting",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "fastify": "^4.24.3",
+    "better-sqlite3": "^9.0.0"
+  }
+}
